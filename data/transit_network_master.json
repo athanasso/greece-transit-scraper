@@ -1,6 +1,6 @@
 {
   "version": "2026.11.1",
-  "updatedAt": "2026-12-20T08:58:35.781332+00:00",
+  "updatedAt": "2026-12-27T09:47:08.041236+00:00",
   "schematicMaps": {
     "athens": "https://raw.githubusercontent.com/athanasso/greece-transit-scraper/main/assets/maps/athens_schematic.jpg",
     "thessaloniki": "https://raw.githubusercontent.com/athanasso/greece-transit-scraper/main/assets/maps/thessaloniki_schematic.jpg"
